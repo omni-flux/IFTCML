@@ -1,0 +1,8 @@
+dev.lapkey.android.app-pngs-0 C:\Users\OmkarNayak\Desktop\lapkey\lapkey-android\app\build\generated\res\pngs\debug
+dev.lapkey.android.app-resValues-1 C:\Users\OmkarNayak\Desktop\lapkey\lapkey-android\app\build\generated\res\resValues\debug
+dev.lapkey.android.app-updated_navigation_xml-2 C:\Users\OmkarNayak\Desktop\lapkey\lapkey-android\app\build\generated\updated_navigation_xml\debug
+dev.lapkey.android.app-packageDebugResources-3 C:\Users\OmkarNayak\Desktop\lapkey\lapkey-android\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+dev.lapkey.android.app-packageDebugResources-4 C:\Users\OmkarNayak\Desktop\lapkey\lapkey-android\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+dev.lapkey.android.app-debug-5 C:\Users\OmkarNayak\Desktop\lapkey\lapkey-android\app\build\intermediates\merged_res\debug\mergeDebugResources
+dev.lapkey.android.app-debug-6 C:\Users\OmkarNayak\Desktop\lapkey\lapkey-android\app\src\debug\res
+dev.lapkey.android.app-main-7 C:\Users\OmkarNayak\Desktop\lapkey\lapkey-android\app\src\main\res

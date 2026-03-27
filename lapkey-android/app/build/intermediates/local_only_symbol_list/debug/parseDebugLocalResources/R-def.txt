@@ -1,0 +1,37 @@
+R_DEF: Internal format may change without notice
+local
+color accent
+color bg_dark
+color bg_surface
+color btn_danger
+color btn_primary
+color btn_secondary
+color status_error
+color status_ok
+color text_primary
+color text_secondary
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id action_settings
+id btn_lock
+id btn_mute
+id btn_playpause
+id btn_save
+id btn_screenshot
+id btn_sleep
+id btn_taskmanager
+id btn_test
+id btn_volume_down
+id btn_volume_up
+id input_token
+id input_url
+id status_text
+id toolbar
+id toolbar_settings
+layout activity_main
+layout activity_settings
+menu main_menu
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Theme.LapKey

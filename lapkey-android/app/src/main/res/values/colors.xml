@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Backgrounds -->
+    <color name="bg_dark">#0F0F0F</color>
+    <color name="bg_surface">#1A1A1A</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#888888</color>
+
+    <!-- Buttons -->
+    <color name="btn_danger">#C0392B</color>
+    <color name="btn_primary">#2C3E50</color>
+    <color name="btn_secondary">#1E1E2E</color>
+    <color name="accent">#3498DB</color>
+
+    <!-- Status -->
+    <color name="status_ok">#2ECC71</color>
+    <color name="status_error">#E74C3C</color>
+</resources>
